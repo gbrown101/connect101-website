@@ -83,10 +83,8 @@ export default function Home() {
           </h1>
 
           <p className="mt-7 max-w-xl text-lg leading-8 text-gray-300">
-            Personalized education consulting that empowers students,
-            supports families, and partners with educational organizations
-            to create lasting success.
-          </p>
+  Connect 101 provides education consulting, leadership development, team building, and organizational consulting that helps students, families, teams, and organizations navigate challenges, develop their people, and move forward with confidence.
+</p>
 
           <div className="mt-9 flex flex-col gap-4 sm:flex-row">
             <a
