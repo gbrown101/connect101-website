@@ -120,32 +120,59 @@ export default function Home() {
         </div>
       </section>
 
-      {/* About Preview */}
-      <section
-        id="about"
-        className="border-t border-white/10 bg-[#111111] px-6 py-24 lg:px-10"
-      >
-        <div className="mx-auto max-w-7xl">
-          <div className="max-w-3xl">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.3em] text-[#f5c400]">
-              Why Connect 101
-            </p>
+      {/* About Connect 101 */}
+<section
+  id="about"
+  className="border-t border-white/10 bg-[#111111] px-6 py-24 lg:px-10"
+>
+  <div className="mx-auto max-w-7xl">
+    <div className="max-w-3xl">
+      <p className="mb-4 text-sm font-semibold uppercase tracking-[0.3em] text-[#f5c400]">
+        About Connect 101
+      </p>
 
-            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl">
-              Education is more than a decision.
-              <br />
-              It is a journey.
-            </h2>
+      <h2 className="text-4xl font-bold tracking-tight sm:text-5xl">
+        Helping People Move Forward.
+        <br />
+        Strengthening the Organizations They Lead.
+      </h2>
 
-            <p className="mt-6 text-lg leading-8 text-gray-300">
-              Connect 101 helps students and families navigate that journey
-              with clarity, confidence, and connection. We also work with
-              organizations that want to strengthen the people and systems
-              that make their mission possible.
-            </p>
-          </div>
-        </div>
-      </section>
+      <p className="mt-8 text-lg leading-8 text-gray-300">
+        Education, leadership, and organizational success are connected.
+        Connect 101 Education Consulting was created to help students,
+        families, teams, and organizations navigate challenges, recognize
+        opportunities, and move forward with greater confidence.
+      </p>
+
+      <p className="mt-6 text-lg leading-8 text-gray-300">
+        Founded by <span className="font-semibold text-white">Dr. Gabe Brown</span>,
+        Connect 101 brings more than a decade of higher-education and
+        leadership experience to the work. We provide practical guidance
+        for students and families while helping organizations build stronger
+        teams, develop their people, and create healthier, more effective
+        organizations.
+      </p>
+
+      <p className="mt-6 text-lg leading-8 text-gray-300">
+        At the heart of our leadership work is{" "}
+        <span className="font-semibold text-white">
+          The 101 Leadership Framework
+        </span>
+        , a practical approach to leadership development designed to help
+        individuals understand how they lead, strengthen their relationships,
+        take responsibility, and lead with intention.
+      </p>
+
+      <div className="mt-10 border-l-2 border-[#f5c400] pl-6">
+        <p className="text-2xl font-semibold leading-relaxed text-white sm:text-3xl">
+          Help people move forward.
+          <br />
+          Help organizations grow stronger.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* Services Preview */}
       <section
@@ -158,7 +185,7 @@ export default function Home() {
           </p>
 
           <h2 className="text-4xl font-bold tracking-tight sm:text-5xl">
-            Three ways we connect people to possibility.
+            Three ways we help people and organizations move forward
           </h2>
 
           <div className="mt-12 grid gap-6 md:grid-cols-3">
@@ -176,24 +203,23 @@ export default function Home() {
 
             <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-8 transition hover:border-[#f5c400]/50">
               <h3 className="text-2xl font-bold">
-                Family Engagement
+                Organizations & Teams
               </h3>
 
               <p className="mt-4 leading-7 text-gray-400">
-                Helping families understand the college process so they
-                can support their students without feeling overwhelmed.
+                Helping organizations strengthen their teams, develop their people,
+improve their systems, and build healthier, more effective organizations.
               </p>
             </div>
 
             <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-8 transition hover:border-[#f5c400]/50">
               <h3 className="text-2xl font-bold">
-                Organizational Leadership
+                The 101 Leadership Framework
               </h3>
 
               <p className="mt-4 leading-7 text-gray-400">
-                Leadership development, organizational assessment, and
-                strategic support for educational and nonprofit
-                organizations.
+                A practical leadership framework that helps people understand how they
+lead, strengthen relationships, take responsibility, and lead with intention.
               </p>
             </div>
           </div>
