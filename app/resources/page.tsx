@@ -170,7 +170,7 @@ export default function Resources() {
   </p>
 
   <h3 className="mt-4 text-2xl font-bold">
-    Questions to Ask About Financial Aid
+    Questions to Ask About Financial Aid & FAFSA
   </h3>
 
   <p className="mt-5 leading-8 text-gray-300">

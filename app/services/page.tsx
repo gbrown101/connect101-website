@@ -98,7 +98,7 @@ export default function ServicesPage() {
 
 
 <p className="mt-6 text-2xl font-bold text-white">
-  $150
+  $150 per comparison
 </p>
 
 <a

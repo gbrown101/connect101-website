@@ -115,7 +115,7 @@ export default function FinancialAidPage() {
               </p>
 
               <h3 className="mt-4 text-2xl font-bold">
-                What will college actually cost?
+                What could college actually cost?
               </h3>
 
               <p className="mt-5 leading-8 text-gray-300">
